@@ -96,7 +96,7 @@ Modules to materialize parallel and distributed processing in exhaustive computa
 
 
 # Citation
-If you would like to cite Mobile Desktop Grid (MDG), cite the information (in bibtex format):
+If you would like to cite Mobile Desktop Grid (MDG), cite the information (e.g. in bibtex format):
 
 @Manual{mdg, author = {Choo Jun Tan and Wai Heng Ang and Siau Mei Chan and Huah Yong Chan}, title = {Mobile Desktop Grid (MDG)}, year = {2009}, note = {Software available at \url{https://github.com/choojun/mdg/wiki}} }
 
@@ -108,7 +108,7 @@ If you would like to cite Mobile Desktop Grid (MDG), cite the information (in bi
 **Answer**: Yes, the open source components and dependency middlewares for MDG development are
 * Apache Axis 2 Client. http://ws.apache.org/axis2/
 * Apache Derby. http://db.apache.org/derby
-* Bio Roll & Grid Roll & GridFTP & MPICH from ROCKS 4.2.1. http://www.rocksclusters.org/wordpress<;/a> , http://www.globus.org/grid_software/data/gridftp.php , http://www.mcs.anl.gov/research/projects/mpi/mpich1/
+* Bio Roll & Grid Roll & GridFTP & MPICH from ROCKS 4.2.1. http://www.rocksclusters.org/wordpress , http://www.globus.org/grid_software/data/gridftp.php , http://www.mcs.anl.gov/research/projects/mpi/mpich1/
 * CoGKit. http://wiki.cogkit.org/wiki/Main_Page
 * Cylindrical BLAST Viewer. http://sourceforge.net/projects/cyl-viewer
 * DAV Explorer http://www.davexplorer.org/
