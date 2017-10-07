@@ -25,9 +25,9 @@ Lets MDG team change tomorrow together with you!
 
 Please visit
 
-    Mobile Desktop Grid Project: Sharing Global Clustered Computing Resources at Editor's Daily Blog java.net
-    Harnessing Available Global Clustered Computing Resources at Sun SystemNews Volume 145, Issue 3.
-    USM represents Malaysia at 'Open Jive Regional Challenge 2009' at Asia Research News
+    [Mobile Desktop Grid Project: Sharing Global Clustered Computing Resources at Editor's Daily Blog java.net](https://github.com/choojun/mdg/blob/master/blog.pdf)
+    Harnessing Available Global Clustered Computing Resources at Sun SystemNews Volume 145, Issue 3 ([listing]((https://github.com/choojun/mdg/blob/master/sysnews2.pdf)), (detail)[(https://github.com/choojun/mdg/blob/master/sysnews1.pdf)])
+    [USM represents Malaysia at 'Open Jive Regional Challenge 2009' at Asia Research News](http://www.researchsea.com/html/article.php/aid/4431/cid/1/research/press_release_-_usm_represents_malaysia_at__open_jive_regional_challenge_2009_.html)
 
 
 # MDG Awards
@@ -35,8 +35,10 @@ Please visit
 * The Malaysia Champion
 * The Parasoft's Code Quality Challenge award
 * The Sun Technology award 
+![MDG Modules](https://github.com/choojun/mdg/blob/master/webimages/MalaysiaChampion-MDGTeam.JPG)
 2. Open Jive 2009 Singapore Grand Finals on Tuesday, 28 July 2009 at Stamford Ballroom, Raffles City Convention Centre, Singapore.
 * The Sun Technology award 
+![MDG Modules](https://github.com/choojun/mdg/blob/master/webimages/TechnologyAward-MDGTeam.jpg)
 3. MSC Malaysia APICTA in year 2010 at Malaysia.
 * Finalist 
 
@@ -60,11 +62,16 @@ The MDG client default screen
 
 
 # Binary for Deployment
-Version 	MDG Server
-	MDG Client (Mini edition)
-1.1.2.2 	Fedora 10, WindowsXP with service pack 2	Fedora 10, WindowsXP with service pack 2
+| Version | MDG Server | MDG Client (Mini edition) |
+| ------------- |:-------------:| -----:|
+| 1.1.2.2  | Fedora 10, WindowsXP with service pack 2 | Fedora 10, WindowsXP with service pack 2 |
 
-Note: For source code, obtain it from our SVN, thanks :D
+For MDG Client Mini Version :
+1. Setup in Fedora WindowsXP
+2. Step-by-step using MPICH module with SGE in Fedora WindowsXP
+3. Step-by-step using Blast module with SGE in Fedora
+
+Note: For source code, obtain it from our SVN (still not available due to the wipe down of http://mdg.java.net). Stay tuned, and thanks :D
 
 
 # MDG Demo for Developed Modules
@@ -80,10 +87,7 @@ Modules to materialize parallel and distributed processing in exhaustive computa
 
 ![MDG Modules](https://github.com/choojun/mdg/blob/master/mdg_poster_sg_module.jpg)
 
-For MDG Client Mini Version :
-1. Setup in Fedora WindowsXP
-2. Step-by-step using MPICH module with SGE in Fedora WindowsXP
-3. Step-by-step using Blast module with SGE in Fedora
+
 
 # Presentation & Competition materials
 1. [MDG User & Developer Guide](https://github.com/choojun/mdg/blob/master/mdg.pdf)
@@ -95,20 +99,16 @@ For MDG Client Mini Version :
 
 
 # Citation
-If you would like to cite Mobile Desktop Grid (MDG), cite the following URL:
+If you would like to cite Mobile Desktop Grid (MDG), cite the information (in bibtex format):
 
-Choo Jun Tan, Wai Heng Ang, Siau Mei Chan and Huah Yong Chan, Mobile Desktop Grid (MDG), 2009, software available at http://mdg.java.net.
-
-The bibtex format is as follows
-
-@Manual{mdg, author = {Choo Jun Tan and Wai Heng Ang and Siau Mei Chan and Huah Yong Chan}, title = {Mobile Desktop Grid (MDG)}, year = {2009}, note = {Software available at \url{http://mdg.java.net}} }
+@Manual{mdg, author = {Choo Jun Tan and Wai Heng Ang and Siau Mei Chan and Huah Yong Chan}, title = {Mobile Desktop Grid (MDG)}, year = {2009}, note = {Software available at \url{https://github.com/choojun/mdg/wiki}} }
 
 
 # Frequently Asked Questions
 
-Question: MDG using any open source technologies?
+### Question: MDG using any open source technologies?
 
-Answer: Yes, the open source components and dependency middlewares for MDG development are
+**Answer**: Yes, the open source components and dependency middlewares for MDG development are
 * Apache Axis 2 Client. http://ws.apache.org/axis2/
 * Apache Derby. http://db.apache.org/derby
 * Bio Roll & Grid Roll & GridFTP & MPICH from ROCKS 4.2.1. http://www.rocksclusters.org/wordpress<;/a> , http://www.globus.org/grid_software/data/gridftp.php , http://www.mcs.anl.gov/research/projects/mpi/mpich1/
@@ -125,18 +125,18 @@ Answer: Yes, the open source components and dependency middlewares for MDG devel
 * Sun Open Message Queue (OpenMQ) & https://mq.dev.java.net/
 * Sun OpenSolaris. http://opensolaris.org/os
 
-Question: What is the requirements to join our ROCKS cluster server with MDG solution?
+### Question: What is the requirements to join our ROCKS cluster server with MDG solution?
 
-Answer: We setup our ROCKS cluster servers with following middleware before servers are able to join into MDG Server
+**Answer**: We setup our ROCKS cluster servers with following middleware before servers are able to join into MDG Server
 * Enable WSGRAM (GT4.x) with SGE (6.0u8). Detail setup refer to http://goc.pragma-grid.net/wiki/index.php/Configure_GT4_WSGRAM_on_rocks_4.2.1
 * MonALISA web service 1.8.x, and enable its web service for remote accessible
 * Pragma user/host certificates and exchange with correct CA files. Detail setup refer to "USM (Malaysia) Cluster Users Guide" and "Preparation Guide for New Site" at URL http://goc.pragma-grid.net/pragma-doc/default.html
 * Bio Roll from ROCKS 4.2.1 (for running given NCBI BLAST module only) 
 
-Question: What is job?
+### Question: What is job?
 
-Answer: We define user submit work to the MDG solution as job.
+**Answer**: We define user submit work to the MDG solution as job.
 
-Question: What is BLAST
+### Question: What is BLAST
 
-Answer: Please refer to URL http://blast.ncbi.nlm.nih.gov/Blast.cgi
+**Answer**: Please refer to URL http://blast.ncbi.nlm.nih.gov/Blast.cgi
