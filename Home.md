@@ -22,12 +22,9 @@ Lets MDG team change tomorrow together with you!
 ![MDG Team](https://github.com/choojun/mdg/blob/master/webimages/mdg_team.png)
 
 # What are people said about MDG?
-
-Please visit
-
-    [Mobile Desktop Grid Project: Sharing Global Clustered Computing Resources at Editor's Daily Blog java.net](https://github.com/choojun/mdg/blob/master/blog.pdf)
-    Harnessing Available Global Clustered Computing Resources at Sun SystemNews Volume 145, Issue 3 ([listing]((https://github.com/choojun/mdg/blob/master/sysnews2.pdf)), (detail)[(https://github.com/choojun/mdg/blob/master/sysnews1.pdf)])
-    [USM represents Malaysia at 'Open Jive Regional Challenge 2009' at Asia Research News](http://www.researchsea.com/html/article.php/aid/4431/cid/1/research/press_release_-_usm_represents_malaysia_at__open_jive_regional_challenge_2009_.html)
+1. [Mobile Desktop Grid Project: Sharing Global Clustered Computing Resources at Editor's Daily Blog java.net](https://github.com/choojun/mdg/blob/master/blog.pdf)
+2. Harnessing Available Global Clustered Computing Resources at Sun SystemNews Volume 145, Issue 3 ([listing](https://github.com/choojun/mdg/blob/master/sysnews2.pdf), and with [detail](https://github.com/choojun/mdg/blob/master/sysnews1.pdf))
+3. [USM represents Malaysia at 'Open Jive Regional Challenge 2009' at Asia Research News](http://www.researchsea.com/html/article.php/aid/4431/cid/1/research/press_release_-_usm_represents_malaysia_at__open_jive_regional_challenge_2009_.html)
 
 
 # MDG Awards
