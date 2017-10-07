@@ -1,4 +1,9 @@
-Mobile Desktop Grid (MDG) uses open source technologies and mainly on Java platform that can run on any operating systems. It requires only small hardware requirement as small as any hand held devices that support JAVA (J2SE). Resource contributors around the world need to register their cluster machines joining with MDG Server. The resource users are able to utilize those identified pool resources after registration. Resource contributors are from individual, organization, education institutional and laboratory lab who would like to share out their machine clusters for public use. Whereas resource users are public individuals, university students, organization personnel, lab researchers and officers who require to perform exhaustive computational jobs.
+![Mobile Desktop Grid](https://github.com/choojun/mdg/blob/master/webimages/mdg.png)
+
+**Mobile Desktop Grid (MDG)** uses open source technologies and mainly on Java platform that can run on any operating systems. It requires only small hardware requirement as small as any hand held devices that support JAVA (J2SE). Resource contributors around the world need to register their cluster machines joining with MDG Server. The resource users are able to utilize those identified pool resources after registration. Resource contributors are from individual, organization, education institutional and laboratory lab who would like to share out their machine clusters for public use. Whereas resource users are public individuals, university students, organization personnel, lab researchers and officers who require to perform exhaustive computational jobs.
+
+![MDG Server](https://github.com/choojun/mdg/blob/master/webimages/mdg_server_diagram.png)
+![MDG Client](https://github.com/choojun/mdg/blob/master/webimages/mdg_client_diagram.png)
 
 The capabilities of single organization or individual investing in machines assets and computational powers are limited in growing and always constraint by financial budget. The boundary of single organization or individual that owns machines assets and computational powers can be opened up with the MDG solution. Problem of insufficient resources when addressing global issues have the answer from MDG solution. On top of enjoying unlimited computational resource, MDG solution enables resource user to obtain either homogeneous or heterogeneous cluster resources, different CPU processing speed, and various combination of cluster CPU-memory-network environments. Resource users can perform more unit-testing based on these variety environments to obtain more significant testing results in research. As the result, MDG solution is another researcher daily tool option to use in achieving research project mission and vision, such as global research collaboration modeling in against the pandemic threat of Avian flu and other emerging infectious diseases such as virus SARS and A-H1N1.
 
@@ -9,7 +14,7 @@ MDG offers a new research studying platform for computer science postgraduate st
 We lead to change tomorrow with MDG solution. Public who would like to experience freely parallel and distributed processing implementation model, MDG solution is the answer. Researchers who are addressing global issue in labs have MDG solution as their daily option tools. Let's MDG facilitate you to help the Bottom Billions with your project.
 
 Lets MDG team change tomorrow together with you!
-
+![MDG Team](https://github.com/choojun/mdg/blob/master/webimages/mdg_team.png)
 
 What are people said about MDG?
 
@@ -20,23 +25,15 @@ Please visit
     USM represents Malaysia at 'Open Jive Regional Challenge 2009' at Asia Research News
 
 
-MDG Awards
-date 	Location 	Event 	Awards
-Thursday, 2 July 2009	Bukit Jalil Golf & Country Club, Kuala Lumpur Malaysia 	Open Jive 2009 Malaysia Finals 	
-
-    The Malaysia Champion
-    The Parasoft's Code Quality Challenge award
-    The Sun Technology award 
-
-	
-Tuesday, 28 July 2009 	Stamford Ballroom, Raffles City Convention Centre, Singapore 	Open Jive 2009 Singapore Grand Finals 	
-
-    The Sun Technology award 
-
-		
-2010 	Malaysia 	MSC Malaysia APICTA	
-
-    Finalist 
+# MDG Awards
+1. Thursday, 2 July 2009: Bukit Jalil Golf & Country Club, Kuala Lumpur Malaysia for the Open Jive 2009 Malaysia Finals 	
+* The Malaysia Champion
+* The Parasoft's Code Quality Challenge award
+* The Sun Technology award 
+2. Tuesday, 28 July 2009: Stamford Ballroom, Raffles City Convention Centre, Singapore for the Open Jive 2009 Singapore Grand Finals 	
+* The Sun Technology award 
+3. 2010: Malaysia for the MSC Malaysia APICTA	
+* Finalist 
 
 
 Tested Deployment
@@ -61,33 +58,31 @@ Note: For source code, obtain it from our SVN, thanks :D
 
 
 MDG Demo Clips (in VLC video clips)
+1. Knowledge sharing platform : Viewing Really Simple Syndication (RSS) news (see https://www.youtube.com/watch?v=6QTLyMth5Bg)
+2. Real-time notification platform : Viewing MDG Server broadcasting notification messages (see https://www.youtube.com/watch?v=42JA21b1_4k)
+3. Collaborative file sharing platform : Share research finding universally via http and/or https protocol
+4. Resources allocation module : Managing external cluster resources and users authorization (see https://www.youtube.com/watch?v=qX-NWlk-cbQ&t=31s)
+5. Modules for researcher : 
+Modules to materialize parallel and distributed processing in exhaustive computational research tasks
+* NCBI-BLAST in a module with Globus Toolkit (GT4) using Fork manager (see https://www.youtube.com/watch?v=nU7XFNVugv8)
+* MPICH module with Globus Toolkit (GT4) using Fork manager (see https://www.youtube.com/watch?v=MsG75Ty4T_g) SGE manager (see https://www.youtube.com/watch?v=V0oXFgRq-Do)
 
-    Knowledge sharing platform : Viewing Really Simple Syndication (RSS) news
-    Real-time notification platform : Viewing MDG Server broadcasting notification messages
-    Collaborative file sharing platform : Share research finding universally via http and/or https protocol
-    Resources allocation module : Managing external cluster resources and users authorization
-    Modules for researcher : Modules to materialize parallel and distributed processing in exhaustive computational research tasks
-        NCBI-BLAST in a module with Globus Toolkit (GT4) using Fork manager
-        MPICH module with Globus Toolkit (GT4) using Fork manager SGE manager
-    For MDG Client Mini Version :
-        Setup in Fedora WindowsXP
-        Step-by-step using MPICH module with SGE in Fedora WindowsXP
-        Step-by-step using Blast module with SGE in Fedora
-
+For MDG Client Mini Version :
+1. Setup in Fedora WindowsXP
+2. Step-by-step using MPICH module with SGE in Fedora WindowsXP
+3. Step-by-step using Blast module with SGE in Fedora
 
 Presentation & Competition materials
+1. MDG initial version of User & Developer Guide here
+2. MDG Handout (A4 size) for Singapore Grand Finals here
+3. MDG General Poster (A2 size) for Singapore Grand Finals here
+4. MDG Modules Poster (A2 size) for Singapore Grand Finals here
+5. MDG Slide for Singapore Grand Finals on 28 July 2009 here
+6. MDG Slide for Malaysia Finals on 02 July 2009 here
+7. MDG Slide for Universiti Sains Malaysia (USM) Celebrating Winners on 07 August 2009 here
 
-    MDG initial version of User & Developer Guide here
-    MDG Handout (A4 size) for Singapore Grand Finals here
-    MDG General Poster (A2 size) for Singapore Grand Finals here
-    MDG Modules Poster (A2 size) for Singapore Grand Finals here
-    MDG Slide for Singapore Grand Finals on 28 July 2009 here
-    MDG Slide for Malaysia Finals on 02 July 2009 here
-    MDG Slide for Universiti Sains Malaysia (USM) Celebrating Winners on 07 August 2009 here
 
-
-Citation
-
+# Citation
 If you would like to cite Mobile Desktop Grid (MDG), cite the following URL:
 
 Choo Jun Tan, Wai Heng Ang, Siau Mei Chan and Huah Yong Chan, Mobile Desktop Grid (MDG), 2009, software available at http://mdg.java.net.
@@ -97,7 +92,7 @@ The bibtex format is as follows
 @Manual{mdg, author = {Choo Jun Tan and Wai Heng Ang and Siau Mei Chan and Huah Yong Chan}, title = {Mobile Desktop Grid (MDG)}, year = {2009}, note = {Software available at \url{http://mdg.java.net}} }
 
 
-Frequently Asked Questions
+# Frequently Asked Questions
 
 Question: MDG using any open source technologies?
 
