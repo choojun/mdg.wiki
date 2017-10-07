@@ -91,7 +91,7 @@ For MDG Client Mini Version :
 3. [MDG General Poster (A2 size) for Singapore Grand Finals](https://github.com/choojun/mdg/blob/master/mdg_poster_sg.jpg)
 4. MDG Slide for the Malaysia Finals on 02 July 2009
 5. MDG Slide for the Singapore Grand Finals on 28 July 2009
-6. [MDG Slide for the Celebrating Winners on 07 August 2009 at Universiti Sains Malaysia (USM)]((https://github.com/choojun/mdg/blob/master/openjive_slide_v3.pdf))
+6. [MDG Slide for the Celebrating Winners on 07 August 2009 at Universiti Sains Malaysia (USM)](https://github.com/choojun/mdg/blob/master/openjive_slide_v3.pdf)
 
 
 # Citation
