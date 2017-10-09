@@ -28,6 +28,7 @@ Lets MDG team change tomorrow together with you!
 
 
 # MDG Awards
+![MDG OpenJIVE](https://github.com/choojun/mdg/blob/master/webimages/openjive.jpg)
 1. Open Jive 2009 Malaysia Finals on Thursday, 2 July 2009 at Bukit Jalil Golf & Country Club, Kuala Lumpur Malaysia.
 * The Malaysia Champion
 * The Parasoft's Code Quality Challenge award
